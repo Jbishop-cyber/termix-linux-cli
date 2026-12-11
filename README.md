@@ -1,4 +1,4 @@
-# Jay — Terminal AI Assistant
+# Jay — Terminal Assistant
 
 **Jay is an AI-powered programming and Linux assistant designed to bring AI assistance, terminal operations, code exploration, and Git workflows into one command-line application.**
 
